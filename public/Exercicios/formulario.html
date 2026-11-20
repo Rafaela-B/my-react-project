@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+ <body>
+    <h1>Formulário de Cadastro de Usuário</h1>
+    <form action ="#" method="post">
+ <fieldset>
+          <legend>Dados Cadastrais</legend><br>
+    <label for ="Nome"> Nome: </label>
+    <input type="text" id="nome" name="nome" required><br><br>
+    <label for ="Email"> Email: </label>
+    <input type="email" id="email" name="email" placeholder="email@exemplo.com" required><br><br>
+    <label for="Senha">Senha: </label>
+    <input type="password" id="senha" name="senha" required><br><br>
+    <label for ="Data de Nascimento"> Data de Nascimento: </label><br>
+    <input type="date"><br><br>
+    <label for = "Gênero"> Gênero: </label><br>
+    <input type="radio" id="Masculino" name="fav_language" value="Masculino">
+    <label for="Masculino"> Masculino </label><br>
+    <input type="radio" id="Feminino" name="fav_language" value="Feminino">
+    <label for="Feminino"> Feminino </label><br>
+    <input type="radio" id="Outro" name="fav_language" value="Outro">
+    <label for="Outro"> Outro </label><br><br>
+ </fieldset>
+ <fieldset>
+    <legend>Endereço</legend><br>
+    <label for="Estado">Estado:</label> 
+    <select id="estado" name="estado">
+        <option value="">Selecione seu estado</option>
+        <option value="SP">São Paulo</option>
+        <option value="RJ">Rio de Janeiro</option>
+        <option value="MG">Minas Gerais</option>
+        <option value="BA">Bahia</option>
+    </select><br><br>
+    <label for="Cidade">Cidade:</label>
+    <input type="text" id="cidade" name="cidade"><br><br>
+    <label for="Rua">Rua:</label>
+    <input type="text" id="rua" name="rua"><br><br>
+    <label for="Número">Número:</label>
+    <input type="number" id="numero" name="numero"><br><br>
+    <label for="CEP">CEP:</label>
+    <input type="number" id="quantity" name="cep" placeholder="00000-000" ><br><br>
+ </fieldset>
+ <br>
+ <fieldset>
+    <legend> Informações Adicionais</legend><br>
+    <label for="interesses">Interesses:</label><br>
+    <input type="checkbox" id="interesse1" name="interesse1" value="tecnologia">
+    <label for="interesse1"> Tecnologia </label><br>
+    <input type="checkbox" id="interesse2" name="interesse2" value="esporte">
+    <label for="interesse2"> Esporte </label><br>
+    <input type="checkbox" id="interesse3" name="interesse3" value="música">
+    <label for="interesse3"> Música </label><br>
+    <input type="checkbox" id="interesse4" name="interesse4" value="leitura">
+    <label for="interesse4"> Leitura </label><br><br>
+    <label for="mensagem">Observações:</label><br>
+    <textarea id="mensagem" name="mensagem" rows="4" cols="50"></textarea><br><br>
+ </fieldset>
+ <br>
+    <button type="submit">Enviar</button>
+    <button type="reset">Limpar</button>
+    </form>
+</body>
+</html>

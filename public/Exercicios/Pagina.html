@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina</title>
+</head>
+<body>
+    <fieldset>
+        <legend>Dados Pessoais</legend>
+    <label for ="Nome"> Nome: </label><br>
+    <input type="text" id="nome" name="nome" placeholder="Seu nome"><br><br>
+    <label for ="Email"> Email: </label><br>
+    <input type="email" id="email" name="email" placeholder="email@exemplo.com"><br><br>
+    <label for ="Data de Nascimento"> Data de Nascimento: </label><br>
+    <input type="date"><br><br>
+    <label for = "Gênero"> Gênero: </label><br>
+    <input type="radio" id="Masculino" name="fav_language" value="Masculino">
+    <label for="Masculino"> Masculino </label><br>
+    <input type="radio" id="Feminino" name="fav_language" value="Feminino">
+    <label for="Feminino"> Feminino </label><br>
+    <input type="radio" id="Outro" name="fav_language" value="Outro">
+    <label for="Outro"> Outro </label><br><br>
+    <label for="Foto de Perfil">Foto de Perfil:</label><br>
+    <input type="file" id="myFile" name="filename"><br><br>
+</fieldset>
+  <fieldset>
+     <legend>Preferências e Hobbies</legend>
+    <label for="Escolha seus hobbies"> Escolha seus hobbies: </label><br><br>
+    <input type="checkbox" id="hobby1" name="hobby1" value="livro">
+    <label for="hobby1"> Leitura </label><br>
+    <input type="checkbox" id="hobby2" name="hobby2" value="musica">
+    <label for="hobby2"> Música </label><br>
+    <input type="checkbox" id="hobby3" name="hobby3" value="esporte">
+    <label for="hobby3"> Esporte </label><br>
+    <input type="checkbox" id="hobby4" name="hobby4" value="jogos">
+    <label for="hobby4"> Jogos </label><br><br>
+
+    <label for="favcolor">Cor favorita:</label><br>
+    <input type="color" id="favcolor" name="favcolor"><br><br>
+    <label for="language">Idioma que mais usa:</label><br>
+    <select id="language" name="Language">
+        <option value="es" selected>Espanhol</option>
+        <option value="en" selected>Inglês</option>
+        <option value="pt" selected>Português</option>
+    </select>
+</fieldset>
+    <fieldset>
+        <legend>Mensagem</legend>
+        <label for="sobre">Fale um pouco sobre você:</label><br>
+        <textarea id="sobre" name="sobre" placeholder="Digite aqui..." rows="4" cols="40"></textarea><br>
+</fieldset>
+<br>
+     <input type="submit" value="Enviar">
+</body> 
+</html>
