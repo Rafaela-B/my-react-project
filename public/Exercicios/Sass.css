@@ -1,9 +1,16 @@
-body{
-    font-family: Helvetica, sans-serif;
-    font-size: 18px;
-    color: red
+body {
+  font-family: Helvetica, sans-serif;
+  font-size: 18px;
+  color: black;
 }
-#container{
-    width: 680px;
-    border: 1px blue double;
+
+#container {
+  width: 680px;
+  border: 8px red double;
+  padding: 20px;
 }
+#container .titulo {
+  text-align: center;
+}
+
+/*# sourceMappingURL=Sass.css.map */

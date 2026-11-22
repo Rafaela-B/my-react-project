@@ -1,5 +1,6 @@
 $myfont: Helvetica, sans-serif;
-$myColor: red;
+$myColor: black;
+$borderColor: red;
 $myFontSize: 18px;
 $myWidth: 680px;
 
@@ -10,4 +11,12 @@ body{
 }
 #container{
     width: $myWidth;
+    border: 8px $borderColor double;
+    padding: 20px;
+
+.titulo{
+    text-align: center;
+}
+
  }
+
